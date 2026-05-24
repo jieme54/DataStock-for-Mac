@@ -8,7 +8,7 @@ DataStock is a native macOS app for keeping one parent folder or file synchroniz
 
 For users who only want the app, download the prebuilt archive:
 
-[Download DataStock 0.1.0 for macOS](dist/DataStock-0.1.0-macOS.zip)
+[Download DataStock 0.1.0 for macOS](https://github.com/jieme54/DataStock-for-Mac/releases/download/v0.1.0/DataStock-0.1.0-macOS.zip)
 
 Unzip the archive, move `DataStock.app` to `/Applications`, then open it. The app is ad-hoc signed but not notarized, so macOS may ask you to confirm the first launch from Finder with **Open**.
 
